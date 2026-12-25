@@ -4,8 +4,8 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#111827" />
-  <meta name="description" content="adidas Lightblaze Slide 'Triple Black' (JQ8056) — US Men 11 / US Women 12 / UK 11 / EUR 46. New in original box. Ships via USPS Ground. Sold by Haggle Goods. (A13)" />
-  <title>adidas Lightblaze Slide 'Triple Black' (JQ8056) | Haggle Goods</title>
+  <meta name="description" content="adidas Lightblaze Slide 'Triple Black' (JQ8056) — US Men 11 / US Women 12 / UK 11 / EUR 46. New in original box. Ships via USPS Ground. Sold by haggle goods. (A13)" />
+  <title>adidas Lightblaze Slide 'Triple Black' (JQ8056) | haggle goods</title>
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
   <link rel="apple-touch-icon" href="icon-192.png" />
@@ -98,19 +98,22 @@
       color: var(--text);
     }
 
-    .brand-mark {
+    .brand-logo-img {
       width: 34px;
       height: 34px;
       border-radius: 50%;
-      background: var(--text);
-      color: #FFFFFF;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.78rem;
-      font-weight: 800;
-      letter-spacing: -0.03em;
+      object-fit: cover;
       flex-shrink: 0;
+      display: block;
+    }
+
+    .footer-logo-img {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+      display: block;
     }
 
     .header-controls {
@@ -909,9 +912,9 @@
   <!-- Header -->
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand-link" href="#top" aria-label="Haggle Goods home">
-        <span class="brand-mark" aria-hidden="true">HG</span>
-        <span>Haggle Goods</span>
+      <a class="brand-link" href="#top" aria-label="haggle goods home">
+        <img class="brand-logo-img" src="https://charger.hagglegoods.store/haggle-goods-logo.png" alt="haggle goods logo" width="34" height="34" />
+        <span>haggle goods</span>
       </a>
       <div class="header-controls">
         <button id="installBtn" class="round-btn" type="button" aria-label="Install App" title="Install App">
@@ -1096,8 +1099,8 @@
 
       <div class="footer-brand">
         <div class="footer-brand-badge">
-          <span class="brand-mark" aria-hidden="true">HG</span>
-          <span>Haggle Goods</span>
+          <img class="footer-logo-img" src="https://charger.hagglegoods.store/haggle-goods-logo.png" alt="haggle goods logo" width="28" height="28" />
+          <span>haggle goods</span>
         </div>
         <p class="footer-copy">&copy; Powered by haggle goods.</p>
       </div>
